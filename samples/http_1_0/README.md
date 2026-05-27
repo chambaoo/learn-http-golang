@@ -4,5 +4,5 @@ curl http://localhost:18888
 ```
 
 ```
-go run ./samples/http/src/main.go
+go run ./samples/http_1_0/src/main.go
 ```
